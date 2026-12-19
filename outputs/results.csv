@@ -1,0 +1,16 @@
+model,features,rounded,stretched,sd
+linear,all,0.2818,0.4032,0.0119
+linear,alcohol,0.2753,0.4032,0.0116
+linear,no_alcohol,0.0496,0.1273,0.0112
+tree,all,0.3534,0.4196,0.0126
+tree,alcohol,0.3313,0.4209,0.0121
+tree,no_alcohol,0.0594,0.1049,0.0156
+lightgbm,all,0.3317,0.4145,0.0117
+lightgbm,alcohol,0.3411,0.4206,0.0118
+lightgbm,no_alcohol,0.0610,0.1304,0.0133
+ebm,all,0.3222,0.4140,0.0124
+ebm,alcohol,0.3302,0.4203,0.0123
+ebm,no_alcohol,0.0552,0.1367,0.0136
+mlp,all,0.2743,0.3729,0.0129
+mlp,alcohol,0.2995,0.4171,0.0105
+mlp,no_alcohol,0.0601,0.1033,0.0190

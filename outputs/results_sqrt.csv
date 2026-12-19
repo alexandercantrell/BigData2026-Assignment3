@@ -1,0 +1,6 @@
+model,features,rounded,stretched,sd
+linear,alcohol,0.3300,0.3997,0.0101
+tree,alcohol,0.3637,0.4172,0.0131
+lightgbm,alcohol,0.3477,0.4076,0.0143
+ebm,alcohol,0.3588,0.4190,0.0121
+mlp,alcohol,0.3356,0.4013,0.0195
